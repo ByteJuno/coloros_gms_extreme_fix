@@ -1,12 +1,13 @@
 # ColorOS GMS 推送平衡修复
 
 > [!WARNING]
-> **本项目已停止维护，不再更新，也不再处理 Issue。**
+> **本项目已停止维护，不再更新，也不再处理 Issue。 / This project is deprecated and archived.**
 >
-> 请改用后续项目 **[fcmfix-oneplus15-coloros16](https://github.com/Artifical0/fcmfix-oneplus15-coloros16)**（需要 Root + LSPosed），它针对一加 15 / ColorOS 16 的 FCM 推送问题持续维护：
+> 请改用后续项目 **[fcmfix-coloros](https://github.com/ByteJuno/fcmfix-coloros)**（需要 Root + LSPosed），它针对国行 ColorOS 16 / 17 的 FCM 推送问题持续维护；
+> Please migrate to **[ByteJuno/fcmfix-coloros](https://github.com/ByteJuno/fcmfix-coloros)** (Root + LSPosed), actively maintained for China-ROM ColorOS 16 / 17:
 >
-> - 项目主页：https://github.com/Artifical0/fcmfix-oneplus15-coloros16
-> - 下载最新版本：https://github.com/Artifical0/fcmfix-oneplus15-coloros16/releases/latest
+> - 项目主页 / Repository：https://github.com/ByteJuno/fcmfix-coloros
+> - 下载最新版本 / Latest release：https://github.com/ByteJuno/fcmfix-coloros/releases/latest
 >
 > 迁移建议：先在模块管理器中停用并卸载本模块、重启，再按新项目 README 安装，避免两者同时修改系统推送策略。
 
